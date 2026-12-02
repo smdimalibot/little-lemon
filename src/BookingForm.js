@@ -24,7 +24,7 @@ function BookingForm({ availableTimes, dispatch }) {
             return;
         }
         if (!Number.isInteger(guestCount) || guestCount < 1 || guestCount > 10) {
-            setErrorMessage('Number of guests must be between the numbers of 1 and 10.');
+            setErrorMessage('Number of guests must be between 1 and 10.');
             return;
         }
 
@@ -50,7 +50,7 @@ function BookingForm({ availableTimes, dispatch }) {
                 <p><strong>Date:</strong> {confirmedBooking.date}</p>
                 <p><strong>Time:</strong> {confirmedBooking.time}</p>
                 <p><strong>Guests:</strong> {confirmedBooking.guests}</p>
-                <p><strong>Occasion</strong> {confirmedBooking.occasion}</p>
+                <p><strong>Occasion:</strong> {confirmedBooking.occasion}</p>
                 <button
                     type="button"
                     className="btn-primary"

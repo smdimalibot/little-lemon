@@ -69,7 +69,7 @@ img {
   border-radius: 8px;
 }
 
-.hero-section :focus-visible, .footer :focus-, .booking-section > h2 :focus-visible {
+.hero-section :focus-visible, .footer :focus-visible, .booking-section > h2 :focus-visible {
   outline-color: white;
 }
 
@@ -88,7 +88,7 @@ nav {
   max-width: 1440px;
   margin: 0 auto;
   padding: 16px 20px;
-  background-color: #495e57;
+  background-color: #FFFFFF;
 }
 
 nav img {
@@ -132,6 +132,9 @@ footer {
   color: #EDEFEE;
   padding: 40px 20px;
   text-align: center;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
 }
 
 footer p,
@@ -224,8 +227,10 @@ footer span {
   display: flex;
   justify-content: space-between;
   align-items: center;
+  max-width: 1100px;
+  width: 100%;
+  margin: 0 auto 8px;
   gap: 16px;
-  margin-bottom: 0;
 }
 
 .specials-header .btn-primary {
@@ -252,14 +257,6 @@ footer span {
   height: 200px;
   object-fit: cover;
   border-radius: 0;
-}
-
-.card-body {
-  padding: 20px;
-  display: flex;
-  flex-direction: column;
-  flex: 1;
-  gap: 12px;
 }
 
 .card-body {
@@ -299,24 +296,32 @@ a.order-link:hover {
   color: #495E57;
 }
 
-.testimonial-section {
+.testimonials-section {
   background-color: #495E57;
-  padding: 60px max(20px, calc((100% - 1100px)) / 2);
-  text-align: center;
+  padding: 60px 20px;
+}
+
+.testimonials-inner {
+  max-width: 1100px;
+  margin: 0 auto;
 }
 
 .testimonials-grid {
   display: grid;
   grid-template-columns: repeat(4, 1fr);
   gap: 20px;
-  max-width: 1100px;
-  margin: 30px auto 0;
 }
 
 .testimonial-card {
   background-color: #FFFFFF;
   padding: 20px;
   border-radius: 16px;
+  text-align: left;
+}
+
+.testimonials-section h2 {
+  color: #FFFFFF;
+  margin-bottom: 24px;
   text-align: left;
 }
 
@@ -380,7 +385,6 @@ a.order-link:hover {
   width: calc(100% - 40px);
   max-width: 480px !important;
   margin: 0 auto;
-  padding: 0 auto;
   padding: 32px;
   background-color: white;
   border: 1px solid #EDEFEE;
@@ -558,11 +562,11 @@ a.order-link:hover {
   }
 
   .specials,
-  .testimonial-grid {
+  .testimonials-grid {
     grid-template-columns: 1fr;
   }
 
-  .special-header {
+  .specials-header {
     flex-direction: column;
     align-items: stretch;
     text-align: center;

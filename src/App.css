@@ -69,7 +69,7 @@ img {
   border-radius: 8px;
 }
 
-.hero-section :focus-visible, footer :focus-, .booking-section > h2 :focus-visible {
+.hero-section :focus-visible, .footer :focus-, .booking-section > h2 :focus-visible {
   outline-color: white;
 }
 
@@ -172,8 +172,8 @@ footer span {
 }
 
 .hero-section {
-  background-color: #EE9972;
-  padding: 48px max(20px, calc((100% - 1100)) / 2);
+  background-color: #495E57;
+  padding: 48px max(20px, calc((100% - 1100px)) / 2);
 }
 
 .hero-content {
@@ -190,7 +190,7 @@ footer span {
   max-width: 520px;
 }
 
-hero-text h1 {
+.hero-text h1 {
   color: #F4CE14;
 }
 
@@ -216,7 +216,7 @@ hero-text h1 {
   display: grid;
   grid-template-columns: repeat(3, 1fr);
   gap: 30px;
-  padding: 60px max(20px, calc((100% - 1100)) / 2);
+  padding: 60px max(20px, calc((100% - 1100px)) / 2);
 }
 
 .specials-header {
@@ -301,7 +301,7 @@ a.order-link:hover {
 
 .testimonial-section {
   background-color: #495E57;
-  padding: 60px max(20px, calc((100% - 1100)) / 2);
+  padding: 60px max(20px, calc((100% - 1100px)) / 2);
   text-align: center;
 }
 
@@ -309,7 +309,7 @@ a.order-link:hover {
   display: grid;
   grid-template-columns: repeat(4, 1fr);
   gap: 20px;
-  max-width: max(20px, calc((100% - 1100)) / 2);
+  max-width: 1100px;
   margin: 30px auto 0;
 }
 
@@ -335,14 +335,14 @@ a.order-link:hover {
   display: flex;
   justify-content: space-between;
   align-items: center;
-  max-width: max(20px, calc((100% - 1100)) / 2);
+  max-width: 1100px;
   margin: 60px auto;
   padding: 0 20px;
   gap: 40px;
 }
 
 .chicago-text {
-  flex: 1 1 50%
+  flex: 1 1 50%;
 }
 
 .chicago-text h2 {
@@ -385,7 +385,7 @@ a.order-link:hover {
   background-color: white;
   border: 1px solid #EDEFEE;
   border-radius: 16px;
-  box-shadow: 0 4pc 16px rgba(51, 51, 51, 0.12);
+  box-shadow: 0 4px 16px rgba(51, 51, 51, 0.12);
 }
 
 .booking-section label,
@@ -417,9 +417,8 @@ a.order-link:hover {
 .booking-form input:focus-visible,
 .booking-form select:focus-visible,
 .booking-form textarea:focus-visible {
-  border-color: 3px solid #333333;
+  border: 3px solid #333333;
   outline-offset: 2px;
-  border-color: #333333;
 }
 
 .booking-section input:user-invalid,

@@ -301,14 +301,23 @@ a.order-link:hover {
   padding: 60px 20px;
 }
 
-.testimonials-inner {
+.testimionial-sections .testimonials-inner {
+  width: 100%;
   max-width: 1100px;
   margin: 0 auto;
 }
 
+.testimonials-section .testimonials-inner > h2 {
+  display: block;
+  width: 100%;
+  color: #FFFFFF;
+  text-align: center;
+  margin: 0 0 24px;
+}
+
 .testimonials-grid {
   display: grid;
-  grid-template-columns: repeat(4, 1fr);
+  grid-template-columns: repeat(4,minmax(0,1fr));
   gap: 20px;
 }
 
@@ -316,12 +325,6 @@ a.order-link:hover {
   background-color: #FFFFFF;
   padding: 20px;
   border-radius: 16px;
-  text-align: left;
-}
-
-.testimonials-section h2 {
-  color: #FFFFFF;
-  margin-bottom: 24px;
   text-align: left;
 }
 
@@ -385,7 +388,6 @@ a.order-link:hover {
   width: calc(100% - 40px);
   max-width: 480px !important;
   margin: 0 auto;
-  padding: 32px;
   background-color: white;
   border: 1px solid #EDEFEE;
   border-radius: 16px;
